@@ -1,0 +1,29 @@
+{
+  "defaults": {
+    "speed": 200,
+    "capacity": 500
+  },
+  "scale": 1000,
+  "originalOutputScale": 100,
+  "centroidSlices": 10000,
+  "curveSamples": 251,
+  "inputMembership": {
+    "midpoint": 0.5
+  },
+  "outputMembership": {
+    "low": {
+      "flatEnd": 0.22,
+      "zeroAt": 0.38
+    },
+    "normal": {
+      "zeroLeft": 0.26,
+      "flatStart": 0.45,
+      "flatEnd": 0.56,
+      "zeroRight": 0.75
+    },
+    "high": {
+      "zeroAt": 0.63,
+      "flatStart": 0.79
+    }
+  }
+}

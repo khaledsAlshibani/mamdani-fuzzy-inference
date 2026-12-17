@@ -1,0 +1,56 @@
+[
+  {
+    "id": "R01",
+    "when": { "speed": "low", "capacity": "low" },
+    "then": { "risk": "normal" },
+    "explanation": "Low speed keeps movement manageable, while low battery capacity raises risk to normal."
+  },
+  {
+    "id": "R02",
+    "when": { "speed": "low", "capacity": "medium" },
+    "then": { "risk": "low" },
+    "explanation": "Low speed paired with medium battery capacity keeps overall operating risk low."
+  },
+  {
+    "id": "R03",
+    "when": { "speed": "low", "capacity": "high" },
+    "then": { "risk": "low" },
+    "explanation": "Low speed and ample battery capacity give the safest operating margin."
+  },
+  {
+    "id": "R04",
+    "when": { "speed": "medium", "capacity": "low" },
+    "then": { "risk": "high" },
+    "explanation": "Medium speed combined with low battery reserve increases risk to high."
+  },
+  {
+    "id": "R05",
+    "when": { "speed": "medium", "capacity": "medium" },
+    "then": { "risk": "normal" },
+    "explanation": "Medium speed and medium battery capacity balance out to normal risk."
+  },
+  {
+    "id": "R06",
+    "when": { "speed": "medium", "capacity": "high" },
+    "then": { "risk": "low" },
+    "explanation": "High battery capacity offsets medium speed, keeping risk low."
+  },
+  {
+    "id": "R07",
+    "when": { "speed": "high", "capacity": "low" },
+    "then": { "risk": "high" },
+    "explanation": "High speed with low battery capacity places the node in the highest-risk state."
+  },
+  {
+    "id": "R08",
+    "when": { "speed": "high", "capacity": "medium" },
+    "then": { "risk": "high" },
+    "explanation": "High speed outweighs a medium battery reserve, yielding high risk."
+  },
+  {
+    "id": "R09",
+    "when": { "speed": "high", "capacity": "high" },
+    "then": { "risk": "normal" },
+    "explanation": "High battery capacity moderates high speed down to normal risk."
+  }
+]
